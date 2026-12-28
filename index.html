@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="GRAIN &amp; BRAISE, concept fictif de boulangerie artisanale à La Baule : découvrez nos pains, viennoiseries, pâtisseries et la simulation de commande avec retrait."><link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48"><title>GRAIN &amp; BRAISE — Boulangerie artisanale fictive</title><link rel="stylesheet" href="css/style.css">
+
+
+</head><body>
+<a href="#main" class="skip" data-t="skip">Aller au contenu</a>
+<header class="header" id="haut">
+<div class="wrap">
+<div class="header-top"><a class="wordmark" href="#accueil" aria-label="GRAIN &amp; BRAISE"><span class="wheat-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="logo-text">GRAIN <b>&amp; BRAISE</b></span><span class="logo-caption" data-t="brandSub">BOULANGERIE ARTISANALE</span></a></div>
+<div class="preferences">
+<button class="preference-btn" type="button" id="lang-open"><span data-t="language" class="prefs-label">Langue</span> <span id="lang-code">FR</span> ▾</button>
+<button class="preference-btn" type="button" id="theme-open"><span class="swatch-icon" aria-hidden="true"></span><span data-t="colors" class="prefs-label">Couleurs</span> ▾</button>
+</div>
+<div class="navrow">
+<button class="menu" aria-expanded="false" aria-controls="navigation" type="button"><span class="lines" aria-hidden="true">☰</span> <span data-t="menu">Menu</span></button>
+<nav id="navigation" aria-label="Navigation"><a class="active" href="#accueil" data-t="home" aria-current="page">Accueil</a><a href="#produits" data-t="products">Nos produits</a><a href="#savoir-faire" data-t="craft">Notre savoir-faire</a><a href="#infos" data-t="info">Infos pratiques</a></nav>
+<button type="button" class="basket-button" id="basket-open"><span data-t="basket">Panier</span> <span class="count" id="count" aria-live="polite">0</span></button>
+</div></div></header>
+<main id="main" class="view-stage">
+<div class="view" id="accueil" data-view="accueil">
+<section class="hero" aria-labelledby="titre"><div class="wrap">
+<div class="hero-top"><p class="eyebrow" data-t="heroLabel">Boulangerie artisanale · Concept fictif · La Baule</p><h1 id="titre" tabindex="-1" data-t="slogan">Le goût du temps bien fait.</h1><p class="lead" data-t="lead">Des farines choisies, des gestes précis, la chaleur du four.</p>
+<a class="button button-cream" href="#produits"><span data-t="discover">Découvrir nos produits</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+<div class="gallery">
+<figure class="photo"><img alt="Fournil artisanal aux murs de brique, four allumé et pains sur des étagères" data-alt="bakery" src="assets/images/fournil.webp" width="1400" height="933" srcset="assets/images/fournil-480.webp 480w, assets/images/fournil-768.webp 768w, assets/images/fournil-1080.webp 1080w, assets/images/fournil.webp 1400w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1000px) 42vw, (max-width: 1400px) 43vw, 580px" fetchpriority="high" loading="eager"><figcaption data-t="bakery">La chaleur du fournil</figcaption></figure>
+<figure class="photo"><img alt="Pain au levain à la croûte dorée" data-alt="bread" src="assets/images/pain-levain.webp" width="880" height="1100" srcset="assets/images/pain-levain-320.webp 320w, assets/images/pain-levain-480.webp 480w, assets/images/pain-levain-640.webp 640w, assets/images/pain-levain.webp 880w" sizes="(max-width: 700px) calc(50vw - 20.5px), (max-width: 1400px) 27vw, 360px" loading="lazy" decoding="async"><figcaption data-t="bread">Du grain au pain</figcaption></figure>
+<figure class="photo"><img alt="Mains du boulanger façonnant une pâte" data-alt="dough" src="assets/images/faconnage.webp" width="880" height="1100" srcset="assets/images/faconnage-320.webp 320w, assets/images/faconnage-480.webp 480w, assets/images/faconnage-640.webp 640w, assets/images/faconnage.webp 880w" sizes="(max-width: 700px) calc(50vw - 20.5px), (max-width: 1400px) 27vw, 360px" loading="lazy" decoding="async"><figcaption data-t="dough">Le geste artisanal</figcaption></figure>
+</div></div></section>
+<section class="products"><div class="wrap">
+<div class="section-heading"><h2 data-t="oven">À la sortie du four.</h2><p data-t="selection">Notre sélection du jour, entre classiques et gourmandises.</p></div>
+<div class="daily-row" id="home-daily"></div><div class="product-grid" id="home-grid"></div>
+<div class="home-cta"><a class="button button-outline" href="#produits"><span data-t="discover">Découvrir nos produits</span> <span aria-hidden="true">→</span></a></div>
+</div></section>
+<section class="story"><div class="wrap story-grid"><div><p class="eyebrow" data-t="craft">Notre savoir-faire</p><h2 data-t="storyTitle">Le temps. La matière. Le geste.</h2><p data-t="storyLead">Une boulangerie imaginée autour de la patience, du respect des ingrédients et du plaisir du pain frais.</p></div><div class="story-detail" data-story></div></div></section>
+<section class="info"><div class="wrap info-grid"><h2 data-t="practicalTitle">Le plaisir de passer au fournil.</h2><p><span data-t="practicalLead">La Baule et ses alentours · Concept fictif</span><br><span data-t="pickupDemo">Simulation de retrait en boutique, sans paiement réel.</span></p><a class="button button-outline" href="#infos"><span data-t="info">Infos pratiques</span> <span aria-hidden="true">→</span></a></div></section>
+</div>
+<div class="view" id="produits" data-view="produits" hidden>
+<section class="products catalog-page"><div class="wrap">
+<div class="section-heading"><h1 data-t="products" tabindex="-1">Nos produits</h1><p class="catalog-intro" data-t="catalogLead">Explorez nos vingt recettes et composez votre panier à votre rythme.</p></div>
+<div class="daily-row" id="catalog-daily"></div><div class="categories" id="categories" aria-label="Catégories"></div>
+<div class="catalog-meta"><span id="product-count"></span><span data-t="rotation">Une sélection différente chaque jour de la semaine.</span></div>
+<div class="product-grid" id="catalog-grid"></div><p class="fictional" data-t="fictional">Prix et recettes indicatifs — projet fictif</p>
+</div></section></div>
+<div class="view" id="savoir-faire" data-view="savoir-faire" hidden>
+<section class="story craft-page"><div class="wrap craft-grid"><div class="craft-copy"><p class="eyebrow" data-t="craft">Notre savoir-faire</p><h1 tabindex="-1" data-t="slogan">Le goût du temps bien fait.</h1><p data-t="storyLead">Une boulangerie imaginée autour de la patience, du respect des ingrédients et du plaisir du pain frais.</p><div class="story-detail" data-story></div><a class="button button-cream" href="#produits"><span data-t="discover">Découvrir nos produits</span><span class="arrow" aria-hidden="true">→</span></a></div><figure class="craft-photo"><img src="assets/images/faconnage.webp" alt="Façonnage de la pâte" data-alt="dough" width="880" height="1100" srcset="assets/images/faconnage-320.webp 320w, assets/images/faconnage-480.webp 480w, assets/images/faconnage-640.webp 640w, assets/images/faconnage.webp 880w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1400px) 46vw, 640px" loading="lazy" decoding="async"></figure></div></section></div>
+<div class="view" id="infos" data-view="infos" hidden><section class="practical-page"><div class="wrap practical-grid"><div><h1 tabindex="-1" data-t="info">Infos pratiques</h1><p class="practical-lead" data-t="practicalPage">Une boulangerie artisanale imaginée à La Baule et dans ses alentours.</p><dl class="practical-details"><div><dt data-t="store">Le fournil</dt><dd data-t="noAddress">Concept fictif — aucune adresse réelle.</dd></div><div><dt data-t="pickup">Retrait en boutique</dt><dd data-t="pickupDemo">Simulation de retrait en boutique, sans paiement réel.</dd></div><div><dt data-t="hours">Horaires de démonstration</dt><dd data-t="hoursDemo">Tous les jours de 8 h à 18 h (fictif).</dd></div></dl><a class="button button-main" href="#produits"><span data-t="discover">Découvrir nos produits</span><span class="arrow" aria-hidden="true">→</span></a></div><figure class="craft-photo"><img src="assets/images/fournil.webp" alt="Fournil chaleureux" data-alt="bakery" width="1400" height="933" srcset="assets/images/fournil-480.webp 480w, assets/images/fournil-768.webp 768w, assets/images/fournil-1080.webp 1080w, assets/images/fournil.webp 1400w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1400px) 46vw, 640px" loading="lazy" decoding="async"></figure></div></section></div>
+</main>
+<footer class="footer"><div class="wrap"><span>GRAIN &amp; BRAISE — Studio Web IA</span><span data-t="footer">Démonstration V1.0 · Projet fictif · Photographies IA</span></div></footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="drawer"><div class="drawer-head"><h2 id="modal-title"></h2><button class="close" type="button" data-action="close" aria-label="Fermer">×</button></div><div id="modal-body"></div></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/translations.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+</body></html>
